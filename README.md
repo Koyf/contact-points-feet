@@ -1,10 +1,10 @@
-# Contact Points Lite
+# Contact Points Feet
 
-Bug reports and questions for Contact Points Lite, a free Blender add-on that puts the feet of a Rigify or
+Bug reports and questions for Contact Points Feet, a free Blender add-on that puts the feet of a Rigify or
 Auto-Rig Pro character onto surfaces.
 
-- [Report a bug or ask a question](https://github.com/Koyf/contact-points-lite/issues)
-- [Manual](https://contact.automatemill.com/docs/lite/)
+- [Report a bug or ask a question](https://github.com/Koyf/contact-points-feet/issues)
+- [Manual](https://contact.automatemill.com/docs/feet/)
 
 In a bug report, please include:
 
