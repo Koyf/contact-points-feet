@@ -18,9 +18,10 @@ Both write the rig's own controls, so the result is ordinary poses and keys that
 
 ## Install
 
-1. In Blender, open **Edit > Preferences > Get Extensions**.
-2. In the drop-down menu at the top right, choose **Install from Disk...** and select the `.zip`. Leave it packed.
-3. In the 3D View, press `N` and open the **Contact** tab.
+1. Download the `.zip` from the [latest release](https://github.com/Koyf/contact-points-feet/releases/latest). Leave it packed.
+2. In Blender, open **Edit > Preferences > Get Extensions**.
+3. In the drop-down menu at the top right, choose **Install from Disk...** and select the `.zip`.
+4. In the 3D View, press `N` and open the **Contact** tab.
 
 ## Stand a foot on a surface
 
