@@ -123,6 +123,17 @@ Messages appear in the status bar, or in the tooltip of a greyed-out button. `..
 | is between IK and FK | Set the leg's IK/FK switch to 0 or 1. |
 | no visible mesh ... is deformed by the rig | Show the character's mesh and check its Armature modifier. |
 
+## Changelog
+
+**0.1.4**
+
+- Stick Feet: keeps the feet from sliding during a walk.
+- Manual opens the documentation on GitHub.
+
+**0.1.3**
+
+- Points you switched off stay off when the frame changes.
+
 ## Report a bug
 
 [Open an issue](https://github.com/Koyf/contact-points-feet/issues) with a bug or a question. Please include:
